@@ -3,7 +3,7 @@
 ***
 
 
-Il sistema creato in classe permette di far collegare più **client**, ovvero gli utenti, con un unico **server**, scambiandosi messaggi come in una chat.
+Il codice permette di far collegare più **client**, ovvero gli utenti, con un unico **server**, scambiandosi messaggi come in una chat.
 Il codice è stato scritto in **JAVA** utilizzando **NetBeans**.
 
 La connessione tra i vari client e il server avviene tramite la creazione di un Socket, che con l'inserimento di un indirizzo e una porta crea il collegamento.
