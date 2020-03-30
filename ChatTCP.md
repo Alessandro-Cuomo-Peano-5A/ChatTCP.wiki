@@ -17,7 +17,7 @@ La connessione tra i vari client e il server avviene tramite la creazione di un 
 Classi presenti: **ServerTCP**, **SocketWorker**, **GestioneMex**.
 
 Il **Server** attende le richieste di collegamento dei client che vengono gestite con la creazione di un socket per ogni connessione.
-I socket per la gestione dei collegamenti sono gestiti dalla classe **SocketWorker** che con le interfacce **MessaggeReceived** e **SendMessage** gestisce i collegamenti dei vari client.
+I socket per la gestione dei collegamenti sono gestiti dalla classe **SocketWorker** che con le interfacce **MessageReceived** e **SendMessage** gestisce i collegamenti dei vari client.
 Il Server richiede all'utente la porta sulla quale deve rimanere in ascolto dalle eventuali connessioni dei client. La comunicazione con i client viene gestita creando un socket attraverso la classe **ServerSocket**.
 
 # CLIENT
